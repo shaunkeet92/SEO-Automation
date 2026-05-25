@@ -1,0 +1,31 @@
+page,page_type,clicks,impressions,ctr_%,position,opportunity_type,priority
+https://efgh.xyz/about-us,Product/Service page,38,2237,1.7,5.66,Product Page Low CTR,High
+https://efgh.xyz/events/tour-de-france-efgh-singapore-criterium-2025,Event,9,700,1.29,6.86,Product Page Low CTR,High
+https://efgh.xyz/learn/embedded-finance-in-africa-unlocking-financial-inclusion-and-economic-growth,Learn article,0,585,0.0,7.86,Product Page Low CTR | High Impression No Click,High
+https://efgh.xyz/labs?utm_medium=social&utm_source=linkedin,Product/Service page,2,363,0.55,4.41,Product Page Low CTR,High
+https://efgh.xyz/connectsure,Product/Service page,2,337,0.59,6.5,Product Page Low CTR,High
+https://efgh.xyz/embedded-insurance,Product page,1,270,0.37,7.08,Product Page Low CTR,High
+https://efgh.xyz/careers,Product/Service page,3,235,1.28,7.31,Product Page Low CTR,High
+https://efgh.xyz/faqs,Product/Service page,0,233,0.0,10.53,Product Page Low CTR | High Impression No Click,High
+https://efgh.xyz/learn/the-digital-asset-treasury-dat-from-niche-strategy-to-new-asset-class,Learn article,0,233,0.0,32.67,Product Page Low CTR | High Impression No Click | Deep Position,High
+https://efgh.xyz/leadership-voices,Product/Service page,1,226,0.44,7.19,Product Page Low CTR,High
+https://efgh.xyz/learn/embedded-finance,Learn article,0,132,0.0,33.77,Product Page Low CTR | High Impression No Click | Deep Position,High
+https://efgh.xyz/learn/remittance-growth-without-raising-fees-or-new-revenue-models-for-platforms,Learn article,0,121,0.0,6.4,Product Page Low CTR | High Impression No Click,High
+https://efgh.xyz/embedded-insurance/gig-economy,Product page,1,81,1.23,5.06,Product Page Low CTR,High
+https://efgh.xyz/embedded-insurance/travel-and-lifestyle,Product page,0,77,0.0,10.61,Product Page Low CTR | High Impression No Click,High
+https://efgh.xyz/partners,Product/Service page,1,65,1.54,12.17,Product Page Low CTR,High
+https://efgh.xyz/leadership-voices/most-start-ups-play-safe-why-we-chose-to-play-global,Leadership Voices,0,53,0.0,7.83,Product Page Low CTR | High Impression No Click,High
+https://efgh.xyz/leadership-voices/the-next-ai-bottleneck-is-not-intelligence-it-is-a-liability,Leadership Voices,0,51,0.0,9.67,Product Page Low CTR | High Impression No Click,High
+https://efgh.xyz/learn/why-urgent-cash-loans-are-becoming-more-common,Learn article,0,48,0.0,13.75,Product Page Low CTR,High
+https://efgh.xyz/learn/beyond-the-hype-charting-the-multi-decade-journey-of-tokenizing-everything,Learn article,0,44,0.0,10.34,Product Page Low CTR,High
+https://efgh.xyz/newsroom/press-releases/efgh-and-digital-asset-protection-hhp-high-tech-center-jsc-form-joint-venture-to-build-national-blockchain-infrastructure-in-vietnam-partners-to-build-five-other-digital-projects,Press release,5,398,1.26,4.51,Weak CTR High Volume,Normal
+https://efgh.xyz/newsroom/press-releases/efgh-signs-business-combination-agreement,Press release,4,377,1.06,4.76,Weak CTR High Volume,Normal
+https://efgh.xyz/newsroom,Newsroom,6,331,1.81,6.26,Weak CTR High Volume,Normal
+https://efgh.xyz/authors/chia-hock-lai,Other,3,303,0.99,6.16,Weak CTR High Volume,Normal
+https://efgh.xyz/newsroom/press-releases/embed-financial-group-holdings-efgh-and-remi-technology-announce-strategic-partnership-to-embed-programmable-compliance-into-sovereign-finternets,Press release,5,273,1.83,5.29,Weak CTR High Volume,Normal
+https://efgh.xyz/newsroom/announcements,Announcement,2,214,0.93,6.05,Weak CTR High Volume,Normal
+https://efgh.xyz/tos,Other,0,118,0.0,10.2,High Impression No Click,Normal
+https://efgh.xyz/authors/efgh,Other,0,98,0.0,8.78,High Impression No Click,Normal
+https://efgh.xyz/community-impact,Other,0,82,0.0,16.18,High Impression No Click | Deep Position,Normal
+https://efgh.xyz/newsroom/press-releases/efgh-and-evergreen-africa-holdings-sign-partnership-to-strengthen-transparency-in-social-impact-funding-across-africa,Press release,0,62,0.0,8.77,High Impression No Click,Normal
+https://efgh.xyz/newsroom/press-releases/efgh-signs-memorandum-of-understanding-with-international-cyber-security-ics-joint-stock-company,Press release,0,60,0.0,7.12,High Impression No Click,Normal
